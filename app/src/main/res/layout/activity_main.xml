@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/txtDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:gravity="end|center_vertical"
+        android:textSize="36sp"
+        android:text="0" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:layout_marginTop="12dp" >
+
+        <Button android:id="@+id/btnClear"
+            android:text="@string/op_clear"  />
+        <Button android:id="@+id/btnBack"
+            android:text="@string/op_back" />
+        <Button android:id="@+id/btnSqrt"
+            android:text="@string/op_sqrt" />
+        <Button android:id="@+id/btnDiv"
+            android:text="@string/op_div" />
+        <Button android:id="@+id/btnMul"
+            android:text="@string/op_mul" />
+        <Button android:id="@+id/btnSub"
+            android:text="@string/op_sub" />
+        <Button android:id="@+id/btnAdd"
+            android:text="@string/op_add" />
+        <Button android:id="@+id/btnSign"
+            android:text="@string/op_sign" />
+        <Button android:id="@+id/btnEquals"
+            android:text="@string/op_equals" />
+        <Button android:id="@+id/btn0"
+            android:text="@string/num_0" />
+        <Button android:id="@+id/btn1"
+            android:text="@string/num_1" />
+        <Button android:id="@+id/btn2"
+            android:text="@string/num_2" />
+        <Button android:id="@+id/btn3"
+            android:text="@string/num_3" />
+        <Button android:id="@+id/btn4"
+            android:text="@string/num_4" />
+        <Button android:id="@+id/btn5"
+            android:text="@string/num_5" />
+        <Button android:id="@+id/btn6"
+            android:text="@string/num_6" />
+        <Button android:id="@+id/btn7"
+            android:text="@string/num_7" />
+        <Button android:id="@+id/btn8"
+            android:text="@string/num_8" />
+        <Button android:id="@+id/btn9"
+            android:text="@string/num_9" />
+
+    </GridLayout>
+</LinearLayout>
